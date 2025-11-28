@@ -1,4 +1,4 @@
-# 跳一跳之丝路寻踪
+# 【2025MGPIC】跳一跳之丝路寻踪
 
 游戏采用 MoonBit 编写，主要代码在 `mygame\src` 中，图片和音频素材在 `mygame\pic` 和 `mygame\sound` 中
 
